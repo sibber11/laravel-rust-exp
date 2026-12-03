@@ -17,7 +17,7 @@ pub fn configure() -> ApplicationBuilder {
                 .web(routes::web::routes)
                 .api(routes::api::routes)
                 .channels(routes::channels::routes)
-                .health("/up");
+                .health("/health");
         })
         .with_middleware(|middleware, _| {
             middleware.web(|web| {
